@@ -1,0 +1,103 @@
+﻿/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        ink: '#050505',
+        charcoal: '#111111',
+        steel: '#17181c',
+        ivory: '#f3efe8',
+        mist: '#c8c2b8',
+        silver: '#8f99a8',
+        dusk: '#2b3547',
+        line: 'rgba(255,255,255,0.1)',
+      },
+      fontFamily: {
+        display: ['"Syne"', 'sans-serif'],
+        body: ['"Manrope"', 'sans-serif'],
+        editorial: ['"Cormorant Garamond"', 'serif'],
+      },
+      boxShadow: {
+        glow: '0 25px 70px rgba(0, 0, 0, 0.35)',
+        luxe: '0 30px 90px rgba(0, 0, 0, 0.45)',
+      },
+      letterSpacing: {
+        fluid: '0.18em',
+      },
+      opacity: {
+        8: '0.08',
+        12: '0.12',
+        15: '0.15',
+        16: '0.16',
+        18: '0.18',
+        22: '0.22',
+        24: '0.24',
+        28: '0.28',
+        30: '0.30',
+        34: '0.34',
+        35: '0.35',
+        36: '0.36',
+        38: '0.38',
+        42: '0.42',
+        44: '0.44',
+        45: '0.45',
+        48: '0.48',
+        50: '0.50',
+        54: '0.54',
+        55: '0.55',
+        56: '0.56',
+        58: '0.58',
+        60: '0.60',
+        62: '0.62',
+        64: '0.64',
+        66: '0.66',
+        70: '0.70',
+        72: '0.72',
+        75: '0.75',
+        78: '0.78',
+        80: '0.80',
+        82: '0.82',
+        86: '0.86',
+        88: '0.88',
+        90: '0.90',
+        94: '0.94',
+        95: '0.95',
+      },
+      animation: {
+        marquee: 'marquee 18s linear infinite',
+        'marquee-reverse': 'marquee-reverse 22s linear infinite',
+        float: 'float 8s ease-in-out infinite',
+        pulseline: 'pulseline 3.2s ease-in-out infinite',
+        drift: 'drift 14s ease-in-out infinite',
+      },
+      keyframes: {
+        marquee: {
+          '0%': { transform: 'translate3d(0, 0, 0)' },
+          '100%': { transform: 'translate3d(-50%, 0, 0)' },
+        },
+        'marquee-reverse': {
+          '0%': { transform: 'translate3d(-50%, 0, 0)' },
+          '100%': { transform: 'translate3d(0, 0, 0)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-12px)' },
+        },
+        pulseline: {
+          '0%, 100%': { opacity: '0.35', transform: 'scaleX(0.96)' },
+          '50%': { opacity: '1', transform: 'scaleX(1)' },
+        },
+        drift: {
+          '0%, 100%': { transform: 'translate3d(0, 0, 0)' },
+          '50%': { transform: 'translate3d(0, -14px, 0)' },
+        },
+      },
+      backgroundImage: {
+        noise:
+          "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.05' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.15'/%3E%3C/svg%3E\")",
+      },
+    },
+  },
+  plugins: [],
+};
