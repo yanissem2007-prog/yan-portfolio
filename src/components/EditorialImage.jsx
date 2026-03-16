@@ -35,13 +35,13 @@ function EditorialImage({
           </div>
         </div>
       </div>
-      <div className={`absolute inset-y-5 left-[10%] right-5 overflow-hidden rounded-[24px] border border-white/10 bg-black/30 md:inset-y-6 md:left-[19%] md:right-6 ${frameClassName}`}>
+      <div className={`portrait-container mx-auto max-w-[90%] overflow-hidden rounded-[28px] border border-white/10 bg-black/30 shadow-2xl ${frameClassName}`}>
         <motion.img
           src={src}
           alt={alt}
-          className={`h-full w-full object-cover grayscale-[0.08] transition duration-700 group-hover:scale-[1.04] group-hover:grayscale-0 ${imageClassName}`}
+          className={`w-full h-auto max-h-full object-contain sharp-image clear-hover transition-all duration-700 group-hover:scale-[1.02] ${imageClassName}`}
           style={{ objectPosition }}
-          whileHover={{ scale: 1.04 }}
+          whileHover={{ scale: 1.02 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/18 to-transparent" />

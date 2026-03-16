@@ -79,9 +79,9 @@ function ContactSection() {
                   <div className="relative min-h-[340px] overflow-hidden rounded-[24px] border border-white/10">
                     <img
                       src={contactContent.portraitSrc}
-                      alt="Portrait detail of Yanis for the contact section"
-                      className="absolute inset-0 h-full w-full object-cover"
-                      style={{ objectPosition: '52% 12%' }}
+                      alt={contactContent.portraitAlt}
+                      className="absolute inset-0 h-full w-full object-cover brightness-[0.9] contrast-[1.08]"
+                      style={{ objectPosition: contactContent.portraitPosition }}
                     />
                     <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(4,4,4,0.12),rgba(4,4,4,0.7))]" />
                     <div className="absolute bottom-4 left-4 right-4">

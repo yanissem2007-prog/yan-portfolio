@@ -105,6 +105,21 @@ a {
   }
 }
 
+@layer utilities {
+  .sharp-image {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    @apply brightness-[1.1] contrast-[1.25] saturate-[1.1];
+  }
+  .clear-hover:hover {
+    @apply brightness-105 contrast-[1.15] scale-[1.02] shadow-[0_8px_32px_rgba(255,255,255,0.12)];
+  }
+  .portrait-container {
+    aspect-ratio: 3/4;
+    @apply mx-auto max-h-[80vh] w-full overflow-hidden rounded-[28px];
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

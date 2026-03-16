@@ -90,7 +90,7 @@ function AboutSection() {
                   <img
                     src={aboutContent.portrait.src}
                     alt={aboutContent.portrait.alt}
-                    className="absolute inset-0 h-full w-full object-cover transition duration-700 hover:scale-[1.03]"
+                    className="w-full h-auto max-h-[500px] md:max-h-[600px] object-contain sharp-image clear-hover mx-auto transition-all duration-700 hover:scale-[1.02]"
                     style={{ objectPosition: aboutContent.portrait.objectPosition }}
                   />
                   <div className="absolute bottom-4 left-4 right-4 z-20 md:bottom-5 md:left-5 md:right-5">

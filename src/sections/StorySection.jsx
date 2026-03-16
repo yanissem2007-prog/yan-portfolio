@@ -60,7 +60,7 @@ function StorySection() {
               <motion.img
                 src={storyContent.portrait.src}
                 alt={storyContent.portrait.alt}
-                className="absolute inset-0 h-full w-full object-cover"
+                className="portrait-container h-full w-full object-cover sharp-image clear-hover"
                 style={{ y: imageY, scale: imageScale, objectPosition: storyContent.portrait.objectPosition }}
               />
               <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(4,4,4,0.08),rgba(4,4,4,0.74))]" />
@@ -86,13 +86,13 @@ function StorySection() {
                     <div className="rounded-[28px] border border-white/10 bg-black/32 p-5 backdrop-blur-2xl">
                       <p className="text-[10px] uppercase tracking-fluid text-white/36">Atmosphere</p>
                       <p className="mt-3 font-display text-[clamp(1.9rem,4vw,3.1rem)] leading-[0.95] tracking-[-0.06em] text-ivory">
-                        Real image. Real presence. Stronger memory.
+                        Campaign visual. Stronger memory. Controlled mood.
                       </p>
                     </div>
                     <div className="rounded-[28px] border border-white/10 bg-black/28 p-5 backdrop-blur-2xl">
                       <p className="text-[10px] uppercase tracking-fluid text-white/36">Intent</p>
                       <p className="mt-3 text-sm leading-7 text-white/62">
-                        The storytelling section turns your real night image into a visual identity moment instead of using generic luxury visuals.
+                        The storytelling section now leans into symbolic dark imagery to keep the portfolio cinematic without falling back on generic stock visuals.
                       </p>
                     </div>
                   </div>

@@ -1,9 +1,9 @@
 import aboutPortrait from '../assets/yanis-about-real.jpg';
 import castleAtmosphere from '../assets/atmosphere-castle.jfif';
 import freedomAtmosphere from '../assets/atmosphere-freedom.jfif';
-import heroPortrait from '../assets/yanis-hero-real.jpg';
+import heroStarrySky from '../assets/hero-starry-sky.jfif';
 import mountainAtmosphere from '../assets/atmosphere-mountain.jfif';
-import storyPortrait from '../assets/yanis-story-real.jpg';
+import personalProfileInk from '../assets/personal-profile-ink.jfif';
 
 export const navigationLinks = [
   {
@@ -79,12 +79,12 @@ export const heroContent = {
     { value: '03', label: 'Trading discipline in execution' },
   ],
   portrait: {
-    src: heroPortrait,
-    alt: 'Portrait of Yanis for the hero section',
-    label: 'Hero Portrait',
-    caption: 'Real portrait, tight crop, controlled expression',
-    objectPosition: '54% 14%',
-    backdropWords: ['YANIS', 'DIGITAL', 'PRESENCE'],
+    src: heroStarrySky,
+    alt: 'Black starry sky texture used as the hero campaign background',
+    label: 'Hero Atmosphere',
+    caption: 'Star field texture, quieter tension, cleaner campaign opening',
+    objectPosition: '50% 50%',
+    backdropWords: ['YANIS', 'NIGHT', 'AURA'],
   },
   atmosphereSrc: freedomAtmosphere,
 };
@@ -347,23 +347,23 @@ export const tradingContent = {
 
 export const storyContent = {
   eyebrow: 'Story / Atmosphere',
-  title: 'A personal image treated like a campaign visual.',
-  quote: 'More than code, a real identity shaped into motion.',
-  copy: 'The storytelling frame uses a real image instead of a stock mood shot. The goal is to make the portfolio feel personal, promotional and recognisable, with atmosphere that belongs to Yanis only.',
+  title: 'A cinematic monochrome visual turned into a brand frame.',
+  quote: 'Night, vision, ambition.',
+  copy: 'The storytelling frame now uses a darker, symbolic visual language to make the portfolio feel more cinematic, controlled and memorable.',
   chapters: [
     'Luxury digital tone without looking corporate',
     'Youth, ambition and calm confidence in the same frame',
     'Scroll pacing designed to feel cinematic rather than standard',
   ],
   portrait: {
-    src: storyPortrait,
-    alt: 'Night lifestyle image of Yanis used for the storytelling section',
-    label: 'Night Frame',
-    caption: 'Real atmosphere, dark contrast, campaign energy',
-    objectPosition: '76% 45%',
+    src: castleAtmosphere,
+    alt: 'Dark castle visual used for the storytelling section',
+    label: 'Night Vision',
+    caption: 'Monochrome castle, stark contrast, cinematic tension',
+    objectPosition: '50% 10%',
     backdropWords: ['NIGHT', 'VISION', 'AMBITION'],
   },
-  atmosphereSrc: castleAtmosphere,
+  atmosphereSrc: mountainAtmosphere,
 };
 
 export const contactContent = {
@@ -375,7 +375,9 @@ export const contactContent = {
   instagram: 'https://www.instagram.com/yanis__sem/',
   github: 'https://github.com/yanissem2007-prog',
   atmosphereSrc: freedomAtmosphere,
-  portraitSrc: heroPortrait,
+  portraitSrc: personalProfileInk,
+  portraitAlt: 'Monochrome blossom artwork used for the final personal profile frame',
+  portraitPosition: '50% 50%',
 };
 
 export const footerContent = {
